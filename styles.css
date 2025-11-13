@@ -1,0 +1,468 @@
+
+/* ========================================
+    ESTILOS GENERALES
+    ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+/* ========================================
+    HEADER Y NAVEGACIÓN
+    ======================================== */
+header {
+    background: #4a69bd;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #1e3799;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+    font-style: italic;
+}
+
+/* Menú de navegación */
+nav {
+    background: #6a89cc;
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: block;
+    transition: background 0.3s;
+}
+
+nav ul li a:hover {
+    background: #1e3799;
+}
+
+/* ========================================
+    CONTENEDOR PRINCIPAL
+    ======================================== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ========================================
+    SECCIONES
+    ======================================== */
+.section {
+    margin: 40px 0;
+    padding: 20px;
+    scroll-margin-top: 60px;
+}
+
+.section h2 {
+    color: #4a69bd;
+    border-bottom: 3px solid #4a69bd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+/* ========================================
+    PÁGINA PRINCIPAL (HOME)
+    ======================================== */
+.hero {
+    background: linear-gradient(135deg, #4a69bd 0%, #6a89cc 100%);
+    color: white;
+    padding: 60px 30px;
+    text-align: center;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.hero h2 {
+    color: white;
+    border: none;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+/* Datos técnicos destacados */
+.specs-box {
+    background: #fffacd;
+    padding: 30px;
+    border: 3px solid #ffd700;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.specs-box h3 {
+    color: #d4a017;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.6rem;
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+.spec-item {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #ffd700;
+}
+
+.spec-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #d4a017;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* ========================================
+    QUIÉNES SOMOS
+    ======================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.about-card {
+    background: #f8f9fa;
+    padding: 25px;
+    border-left: 5px solid #4a69bd;
+    border-radius: 8px;
+}
+
+.about-card h3 {
+    color: #4a69bd;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.team-member {
+    background: #e8f4f8;
+    padding: 20px;
+    border-radius: 8px;
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: #4a69bd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: white;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* ========================================
+    CATÁLOGO DE PRODUCTOS
+    ======================================== */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.product-card {
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.product-icon {
+    font-size: 3.5rem;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #4a69bd;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.product-card ul {
+    margin-left: 20px;
+}
+
+.product-card ul li {
+    margin: 8px 0;
+}
+
+/* ========================================
+    FORMULARIO DE CONTACTO
+    ======================================== */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 25px;
+}
+
+.contact-form {
+    background: #f8f9fa;
+    padding: 30px;
+    border-radius: 10px;
+    border: 2px solid #4a69bd;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.btn-submit {
+    background: #4a69bd;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #1e3799;
+}
+
+.contact-info {
+    background: #e8f4f8;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-info h3 {
+    color: #4a69bd;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    margin: 15px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+}
+
+.contact-item strong {
+    color: #4a69bd;
+}
+
+/* ========================================
+    TABLAS
+    ======================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #4a69bd;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+table tr:nth-child(even) {
+    background: #f8f9fa;
+}
+
+/* ========================================
+    CUADROS INFORMATIVOS
+    ======================================== */
+.info-box {
+    background: #e8f4f8;
+    border-left: 5px solid #4a69bd;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.warning-box {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+.success-box {
+    background: #d4edda;
+    border-left: 5px solid #28a745;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 5px;
+}
+
+/* ========================================
+    FOOTER
+    ======================================== */
+footer {
+    background: #2d3436;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #6a89cc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #4a69bd;
+}
+
+/* ========================================
+    DISEÑO RESPONSIVO
+    ======================================== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav ul li a {
+        text-align: center;
+        padding: 12px;
+        border-bottom: 1px solid #4a69bd;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .section h2 {
+        font-size: 1.6rem;
+    }
+
+    .specs-grid,
+    .product-grid,
+    .about-grid,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .team-member {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+}
